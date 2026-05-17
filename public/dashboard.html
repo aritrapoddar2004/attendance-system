@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Mark Attendance</h2>
+        <div class="form-group">
+            <label for="attendanceDate">Date:</label>
+            <input type="date" id="attendanceDate" required>
+        </div>
+        
+        <form id="attendanceForm">
+            <div class="student-list" id="studentList">
+                <!-- Students will be injected here by JavaScript -->
+            </div>
+            <button type="submit" style="margin-top: 20px;">Save Attendance</button>
+        </form>
+        <button id="logoutBtn">Logout</button>
+    </div>
+    <script src="main.js"></script>
+    <script>
+        // Set today's date as default
+        document.getElementById('attendanceDate').valueAsDate = new Date();
+    </script>
+</body>
+</html>
